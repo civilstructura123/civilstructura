@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/varun%20raj/OneDrive/Desktop/civil/app/globals.css"],"sourcesContent":["body {\n  font-family: 'Inter', sans-serif;\n}\nh1, h2, h3, h4, h5, h6 {\n  font-family: 'Montserrat', sans-serif;\n}\n"],"names":[],"mappings":"AAAA;;;;AAGA"}}]
+}
